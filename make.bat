@@ -17,6 +17,7 @@ if /I "%~1"=="tune-one" goto one
 if /I "%~1"=="benchmark" goto benchmark
 if /I "%~1"=="stats" goto stats
 if /I "%~1"=="explain" goto explain
+if /I "%~1"=="figures-bw" goto figures_bw
 if /I "%~1"=="test" goto test
 if /I "%~1"=="all" goto all
 echo Unknown target: %~1
@@ -35,6 +36,7 @@ echo   tune-one    - one study: make.bat tune-one xgb A 100 [tag]
 echo   benchmark   - final benchmark on holdout test
 echo   stats       - statistical significance tests
 echo   explain     - SHAP explanations
+echo   figures-bw  - grayscale article figures (PNG + TIFF, 300 dpi, 16 cm)
 echo   test        - run pytest
 echo   all         - full pipeline: data, eda, baseline, tune, benchmark, stats, explain, test
 echo   SKIP_TUNE=1 - set SKIP_TUNE=1 (or 'make.bat tune SKIP_TUNE=1') to skip tuning and reuse
@@ -107,6 +109,11 @@ goto end
 :explain
 %PY% -u -m src.explain > reports\logs\explain.log 2>&1
 type reports\logs\explain.log
+goto end
+
+:figures_bw
+%PY% -u -m src.figures_bw > reports\logs\figures_bw.log 2>&1
+type reports\logs\figures_bw.log
 goto end
 
 :test

@@ -4,7 +4,7 @@ VARIANT ?= A
 TRIALS ?= 100
 TAG ?=
 
-.PHONY: help setup data eda smoke baseline tune-smoke tune tune-one benchmark stats explain test all clean
+.PHONY: help setup data eda smoke baseline tune-smoke tune tune-one benchmark stats explain figures-bw test all clean
 
 help:
 	@echo "churn-boosting-benchmark: available targets"
@@ -19,6 +19,7 @@ help:
 	@echo "  benchmark   - final benchmark on holdout test"
 	@echo "  stats       - statistical significance tests"
 	@echo "  explain     - SHAP explanations"
+	@echo "  figures-bw  - grayscale article figures (PNG + TIFF, 300 dpi, 16 cm)"
 	@echo "  test        - run pytest"
 	@echo "  all         - full pipeline: data, eda, baseline, tune, benchmark, stats, explain, test"
 	@echo "  clean       - remove generated artifacts"
@@ -75,6 +76,10 @@ stats:
 explain:
 	$(PY) -u -m src.explain > reports/logs/explain.log 2>&1
 	$(PY) -c "import sys; sys.stdout.write(open('reports/logs/explain.log', encoding='utf-8').read())"
+
+figures-bw:
+	$(PY) -u -m src.figures_bw > reports/logs/figures_bw.log 2>&1
+	$(PY) -c "import sys; sys.stdout.write(open('reports/logs/figures_bw.log', encoding='utf-8').read())"
 
 test:
 	$(PY) -m pytest -q
