@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it using the metadata below."
+type: software
+title: "churn-boosting-benchmark: statistical comparison of XGBoost, LightGBM and CatBoost for customer churn prediction"
+abstract: >-
+  Reproducible benchmark of XGBoost, LightGBM and CatBoost against logistic
+  regression on the Telco Customer Churn dataset (7043 rows). The pipeline
+  includes Optuna tuning, thresholds selected on out-of-fold predictions,
+  repeated 5x5 cross-validation with the corrected resampled t-test, bootstrap
+  on the test set, the exact McNemar test with Holm correction, SHAP
+  explanations and a scenario-based profit-per-customer evaluation. The dataset
+  itself is not distributed with the repository.
+authors:
+  - family-names: Porubov
+    given-names: Aleksandr V.
+    orcid: "https://orcid.org/0009-0001-5199-8232"
+    email: aleks.prb@mail.ru
+    affiliation: "Ural Federal University named after the first President of Russia B.N. Yeltsin"
+    city: Ekaterinburg
+    country: RU
+  - family-names: Nesmiyanova
+    given-names: Elena S.
+    orcid: "https://orcid.org/0009-0004-3076-3962"
+    email: eroninalena@yandex.ru
+    affiliation: "Ural Federal University named after the first President of Russia B.N. Yeltsin"
+    city: Ekaterinburg
+    country: RU
+repository-code: "https://github.com/Shellbaniy/churn-boosting-benchmark"
+url: "https://github.com/Shellbaniy/churn-boosting-benchmark"
+doi: "10.5281/zenodo.25452530"   # раскомментировать после получения DOI от Zenodo (concept DOI)
+version: "1.0.0"
+date-released: "2026-12-20"       # дата релиза на GitHub, формат ГГГГ-ММ-ДД
+license: MIT                    # укажите ту же лицензию, что и в файле LICENSE
+keywords:
+  - customer churn
+  - gradient boosting
+  - XGBoost
+  - LightGBM
+  - CatBoost
+  - statistical significance
+  - Holm correction
+  - SHAP
+  - benchmark
+  - reproducibility

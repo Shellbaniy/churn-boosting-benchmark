@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25452530.svg)](https://doi.org/10.5281/zenodo.25452530)
 # churn-boosting-benchmark
 
 Сравнительный анализ алгоритмов градиентного бустинга XGBoost, LightGBM и CatBoost
