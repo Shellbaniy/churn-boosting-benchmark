@@ -125,3 +125,5 @@ pyzmq==27.2.0
 stack-data==0.6.3
 tornado==6.5.10
 traitlets==5.16.1
+lxml==6.2.1
+python-docx==1.2.0

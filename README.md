@@ -42,7 +42,7 @@ notebooks/         01_eda.ipynb
 reports/figures/   фигуры EDA, Optuna, бенчмарка, статистики и SHAP (в git)
 reports/tables/    итоговые таблицы и предсказания (в git)
 reports/logs/      логи прогонов (в .gitignore)
-article/           текст статьи (пока пусто)
+article/           рукописи статьи для журнала «Бизнес-информатика» (в git)
 data/raw/          исходный CSV (в .gitignore)
 data/processed/    split_indices.npz (в .gitignore)
 Makefile, make.bat, requirements.txt, README.md, PLAN.md, prompt.md
@@ -173,6 +173,21 @@ Bootstrap-CI ROC-AUC на тесте у всех tuned-моделей лежит
 - **Тест читается один раз.** Ровно на этапе 6; далее используются сохранённые
   `test_predictions.parquet` и `thresholds.json`. Этап 8 обучает те же финальные конфигурации
   заново и сверяет предсказания с этим файлом (в прогоне — максимальное расхождение 0.0).
+
+## Статья для журнала «Бизнес-информатика»
+
+Каталог `article/` содержит пакет для подачи в журнал «Бизнес-информатика» (НИУ ВШЭ):
+
+- `article/facts.md` — реестр чисел «показатель → значение в статье → значение в источнике → файл-источник» (генерируется `python -m src.article_facts`);
+- `article/sections/*.md` — исходный текст разделов, аннотаций и ключевых слов (русский и английский);
+- `article/manuscript_full.docx` — полная рукопись с авторами, аффилиациями, ORCID и англоязычным блоком;
+- `article/manuscript_blind.docx` — версия для двойного слепого рецензирования (без авторов, аффилиаций, e-mail, ORCID; ссылка на репозиторий скрыта);
+- `article/figures/` — пять рисунков статьи (PNG и TIFF, 300 dpi, 16 см, чёрно-белые);
+- `article/outline.md` — план статьи с бюджетом знаков по разделам;
+- `article/submission_form.md` — тексты для полей формы подачи и сопроводительное письмо;
+- `article/checks_report.md` — отчёт автопроверок.
+
+Сборка и проверка: `make article` (`make.bat article` в Windows) — последовательно запускает `python -m src.article_facts`, `python -m src.article_build`, `python -m src.article_checks`. Нумерация литературы в docx присваивается по порядку первого цитирования (`src/article_build.py`), библиография в двух стилях — `src/article_refs.py`. Помеченные `[ПРОВЕРИТЬ]` и `[НУЖЕН РУССКОЯЗЫЧНЫЙ ИСТОЧНИК]` места требуют проверки авторами.
 
 ## Лицензия
 

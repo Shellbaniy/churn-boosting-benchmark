@@ -4,7 +4,7 @@ VARIANT ?= A
 TRIALS ?= 100
 TAG ?=
 
-.PHONY: help setup data eda smoke baseline tune-smoke tune tune-one benchmark stats explain figures-bw test all clean
+.PHONY: help setup data eda smoke baseline tune-smoke tune tune-one benchmark stats explain figures-bw article test all clean
 
 help:
 	@echo "churn-boosting-benchmark: available targets"
@@ -20,6 +20,7 @@ help:
 	@echo "  stats       - statistical significance tests"
 	@echo "  explain     - SHAP explanations"
 	@echo "  figures-bw  - grayscale article figures (PNG + TIFF, 300 dpi, 16 cm)"
+	@echo "  article     - article/facts.md, both .docx manuscripts and article/checks_report.md"
 	@echo "  test        - run pytest"
 	@echo "  all         - full pipeline: data, eda, baseline, tune, benchmark, stats, explain, test"
 	@echo "  clean       - remove generated artifacts"
@@ -80,6 +81,12 @@ explain:
 figures-bw:
 	$(PY) -u -m src.figures_bw > reports/logs/figures_bw.log 2>&1
 	$(PY) -c "import sys; sys.stdout.write(open('reports/logs/figures_bw.log', encoding='utf-8').read())"
+
+article:
+	$(PY) -X utf8 -m src.article_facts > reports/logs/article_facts.log 2>&1
+	$(PY) -X utf8 -m src.article_build > reports/logs/article_build.log 2>&1
+	$(PY) -X utf8 -m src.article_checks > reports/logs/article_checks.log 2>&1
+	$(PY) -c "import sys; sys.stdout.write(open('reports/logs/article_checks.log', encoding='utf-8').read())"
 
 test:
 	$(PY) -m pytest -q
