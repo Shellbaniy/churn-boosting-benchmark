@@ -22,7 +22,6 @@ AFFILIATION_EN = (
     "Ural Federal University named after the first President of Russia B.N. Yeltsin, "
     "19 Mira Street, Ekaterinburg 620002, Russia"
 )
-TRANSLITERATION_NOTE = "[ПРОВЕРИТЬ: транслитерация ФИО и аффилиации по ГОСТ 7.79 (система Б) / Scopus-стилю]"
 
 
 @dataclass(frozen=True)
@@ -69,3 +68,18 @@ def authors_line_ru() -> str:
 
 def authors_line_en() -> str:
     return ", ".join(["Aleksandr V. Porubov", "Elena S. Nesmiyanova"])
+
+
+def email_lines_ru() -> list[str]:
+    """Строки e-mail для титульного блока (RU): корреспондирующий автор помечен."""
+    return [
+        f"E-mail: {AUTHORS[0].email} {CORRESPONDING_NOTE_RU}",
+        f"E-mail: {AUTHORS[1].email}",
+    ]
+
+
+def email_lines_en() -> list[str]:
+    return [
+        f"E-mail: {AUTHORS[0].email} {CORRESPONDING_NOTE_EN}",
+        f"E-mail: {AUTHORS[1].email}",
+    ]

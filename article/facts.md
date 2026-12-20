@@ -126,181 +126,179 @@
 | 119 | Разбиений CV на модель | 25 | 25 | reports/logs/stats_manual.log |
 | 120 | Строк в таблице CV-оценок | 175 | 175 | reports/logs/stats_manual.log |
 | 121 | Число tuned-моделей в CV | 7 | 7 | reports/logs/stats_manual.log |
-| 122 | Число зарегистрированных пар | 15 | 15 | reports/logs/stats_manual.log |
+| 122 | Число определённых пар | 15 | 15 | reports/logs/stats_manual.log |
 | 123 | Уровень значимости alpha | 0,05 | 0.05 | reports/logs/stats_manual.log |
 | 124 | Степени свободы t-теста | 24 | 24 | reports/tables/stats_resampled_ttest.csv |
 | 125 | Критическое значение t | 2,064 | 2.0639 | reports/tables/stats_resampled_ttest.csv |
 | 126 | Отношение n_test/n_train | 0,25 | 0.25 | reports/tables/stats_resampled_ttest.csv |
-| 127 | Минимально обнаружимое различие ROC-AUC (MDE) | 0,0021 | 0.0021 | reports/logs/stats_manual.log |
-| 128 | Медианный SE разности ROC-AUC | 0,0010 | 0.0010 | reports/logs/stats_manual.log |
-| 129 | CV ROC-AUC, минимум у бустингов | 0,8489 | 0.848896 | reports/tables/stats_resampled_ttest.csv |
-| 130 | CV ROC-AUC, максимум у бустингов | 0,8506 | 0.850586 | reports/tables/stats_resampled_ttest.csv |
-| 131 | CV ROC-AUC, logreg_tuned | 0,8460 | 0.845967 | reports/tables/stats_resampled_ttest.csv |
-| 132 | CV PR-AUC, минимум у бустингов | 0,6677 | 0.667653 | reports/tables/stats_resampled_ttest.csv |
-| 133 | CV PR-AUC, максимум у бустингов | 0,6714 | 0.671401 | reports/tables/stats_resampled_ttest.csv |
-| 134 | CV PR-AUC, logreg_tuned | 0,6586 | 0.658636 | reports/tables/stats_resampled_ttest.csv |
-| 135 | Разброс ROC-AUC по фолдам CV (минимум std) | 0,0113 | 0.0113 | reports/logs/figures_bw.log |
-| 136 | Разброс ROC-AUC по фолдам CV (максимум std) | 0,0129 | 0.0129 | reports/logs/figures_bw.log |
-| 137 | t-тест ROC-AUC: средняя разность XGBoost A минус logreg | 0,0046 | 0.004619 | reports/tables/stats_resampled_ttest.csv |
-| 138 | t-тест ROC-AUC: минимальный p_holm | 0,1134 | 0.11337495 | reports/tables/stats_resampled_ttest.csv |
-| 139 | t-тест PR-AUC: минимальный p_holm | 0,1673 | 0.16733757 | reports/tables/stats_resampled_ttest.csv |
-| 140 | t-тест ROC-AUC: минимальный p_holm в H3 | 0,8041 | 0.80409269 | reports/tables/stats_resampled_ttest.csv |
-| 141 | t-тест PR-AUC: минимальный p_holm в H3 | 0,5716 | 0.57161923 | reports/tables/stats_resampled_ttest.csv |
-| 142 | t-тест ROC-AUC: минимальный p_holm в H2 | 0,9525 | 0.9524708 | reports/tables/stats_resampled_ttest.csv |
-| 143 | t-тест ROC-AUC, значимых пар после Холма | 0 из 15 | 0 из 15 | reports/logs/stats_manual.log |
-| 144 | t-тест PR-AUC, значимых пар после Холма | 0 из 15 | 0 из 15 | reports/logs/stats_manual.log |
-| 145 | Bootstrap-выборок на тесте | 5000 | 5000 | reports/logs/stats_manual.log |
-| 146 | Bootstrap-ДИ ROC-AUC XGBoost A: нижняя граница | 0,8249 | 0.824907 | reports/tables/stats_bootstrap_ci.csv |
-| 147 | Bootstrap-ДИ ROC-AUC XGBoost A: верхняя граница | 0,8677 | 0.867673 | reports/tables/stats_bootstrap_ci.csv |
-| 148 | Bootstrap-ДИ ROC-AUC logreg: нижняя граница | 0,8180 | 0.818015 | reports/tables/stats_bootstrap_ci.csv |
-| 149 | Bootstrap-ДИ ROC-AUC logreg: верхняя граница | 0,8617 | 0.8617 | reports/tables/stats_bootstrap_ci.csv |
-| 150 | Ширина bootstrap-ДИ ROC-AUC | 0,043 | 0.0430 | reports/logs/figures_bw.log |
-| 151 | Bootstrap-ДИ прибыли XGBoost A: нижняя граница | 9,51 | 9.510291 | reports/tables/stats_bootstrap_ci.csv |
-| 152 | Bootstrap-ДИ прибыли XGBoost A: верхняя граница | 14,30 | 14.300923 | reports/tables/stats_bootstrap_ci.csv |
-| 153 | Bootstrap-ДИ прибыли logreg: нижняя граница | 8,16 | 8.161817 | reports/tables/stats_bootstrap_ci.csv |
-| 154 | Bootstrap-ДИ прибыли logreg: верхняя граница | 13,17 | 13.166253 | reports/tables/stats_bootstrap_ci.csv |
-| 155 | Табл. 3, XGBoost A: ΔROC-AUC | 0,0064 | 0.006416 | reports/tables/stats_bootstrap_diff.csv |
-| 156 | Табл. 3, XGBoost A: p_holm ROC-AUC (bootstrap) | 0,1648 | 0.1648 | reports/tables/stats_bootstrap_diff.csv |
-| 157 | Табл. 3, XGBoost A: ΔPR-AUC | 0,0391 | 0.039067 | reports/tables/stats_bootstrap_diff.csv |
-| 158 | Табл. 3, XGBoost A: p_holm PR-AUC (bootstrap) | 0,0016 | 0.0016 | reports/tables/stats_bootstrap_diff.csv |
-| 159 | Табл. 3, XGBoost A: Δприбыли | 1,20 | 1.200731 | reports/tables/stats_bootstrap_diff.csv |
-| 160 | Табл. 3, XGBoost A: p_holm прибыли (bootstrap) | 0,0252 | 0.0252 | reports/tables/stats_bootstrap_diff.csv |
-| 161 | Табл. 3, XGBoost A: p_holm МакНемара | 0,0006 | 0.00063306 | reports/tables/stats_mcnemar_holm.csv |
-| 162 | Табл. 3, XGBoost A: p_holm t-теста (ROC-AUC) | 0,1134 | 0.11337495 | reports/tables/stats_resampled_ttest.csv |
-| 163 | Табл. 3, XGBoost B: ΔROC-AUC | 0,0063 | 0.006345 | reports/tables/stats_bootstrap_diff.csv |
-| 164 | Табл. 3, XGBoost B: p_holm ROC-AUC (bootstrap) | 0,1460 | 0.146 | reports/tables/stats_bootstrap_diff.csv |
-| 165 | Табл. 3, XGBoost B: ΔPR-AUC | 0,0383 | 0.038335 | reports/tables/stats_bootstrap_diff.csv |
-| 166 | Табл. 3, XGBoost B: p_holm PR-AUC (bootstrap) | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
-| 167 | Табл. 3, XGBoost B: Δприбыли | 1,24 | 1.237786 | reports/tables/stats_bootstrap_diff.csv |
-| 168 | Табл. 3, XGBoost B: p_holm прибыли (bootstrap) | 0,0144 | 0.0144 | reports/tables/stats_bootstrap_diff.csv |
-| 169 | Табл. 3, XGBoost B: p_holm МакНемара | 0,0006 | 0.00063306 | reports/tables/stats_mcnemar_holm.csv |
-| 170 | Табл. 3, XGBoost B: p_holm t-теста (ROC-AUC) | 0,1433 | 0.14328243 | reports/tables/stats_resampled_ttest.csv |
-| 171 | Табл. 3, LightGBM A: ΔROC-AUC | 0,0050 | 0.004984 | reports/tables/stats_bootstrap_diff.csv |
-| 172 | Табл. 3, LightGBM A: p_holm ROC-AUC (bootstrap) | 0,1896 | 0.1896 | reports/tables/stats_bootstrap_diff.csv |
-| 173 | Табл. 3, LightGBM A: ΔPR-AUC | 0,0395 | 0.039457 | reports/tables/stats_bootstrap_diff.csv |
-| 174 | Табл. 3, LightGBM A: p_holm PR-AUC (bootstrap) | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
-| 175 | Табл. 3, LightGBM A: Δприбыли | 1,17 | 1.169397 | reports/tables/stats_bootstrap_diff.csv |
-| 176 | Табл. 3, LightGBM A: p_holm прибыли (bootstrap) | 0,0224 | 0.0224 | reports/tables/stats_bootstrap_diff.csv |
-| 177 | Табл. 3, LightGBM A: p_holm МакНемара | 0,00004 | 4.346e-05 | reports/tables/stats_mcnemar_holm.csv |
-| 178 | Табл. 3, LightGBM A: p_holm t-теста (ROC-AUC) | 0,1478 | 0.1478259 | reports/tables/stats_resampled_ttest.csv |
-| 179 | Табл. 3, LightGBM B: ΔROC-AUC | 0,0066 | 0.006577 | reports/tables/stats_bootstrap_diff.csv |
-| 180 | Табл. 3, LightGBM B: p_holm ROC-AUC (bootstrap) | 0,1648 | 0.1648 | reports/tables/stats_bootstrap_diff.csv |
-| 181 | Табл. 3, LightGBM B: ΔPR-AUC | 0,0342 | 0.034232 | reports/tables/stats_bootstrap_diff.csv |
-| 182 | Табл. 3, LightGBM B: p_holm PR-AUC (bootstrap) | 0,0032 | 0.0032 | reports/tables/stats_bootstrap_diff.csv |
-| 183 | Табл. 3, LightGBM B: Δприбыли | 1,28 | 1.277913 | reports/tables/stats_bootstrap_diff.csv |
-| 184 | Табл. 3, LightGBM B: p_holm прибыли (bootstrap) | 0,0144 | 0.0144 | reports/tables/stats_bootstrap_diff.csv |
-| 185 | Табл. 3, LightGBM B: p_holm МакНемара | 0,0117 | 0.01174142 | reports/tables/stats_mcnemar_holm.csv |
-| 186 | Табл. 3, LightGBM B: p_holm t-теста (ROC-AUC) | 0,1478 | 0.1478259 | reports/tables/stats_resampled_ttest.csv |
-| 187 | Табл. 3, CatBoost A: ΔROC-AUC | 0,0063 | 0.006251 | reports/tables/stats_bootstrap_diff.csv |
-| 188 | Табл. 3, CatBoost A: p_holm ROC-AUC (bootstrap) | 0,1296 | 0.1296 | reports/tables/stats_bootstrap_diff.csv |
-| 189 | Табл. 3, CatBoost A: ΔPR-AUC | 0,0386 | 0.038638 | reports/tables/stats_bootstrap_diff.csv |
-| 190 | Табл. 3, CatBoost A: p_holm PR-AUC (bootstrap) | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
-| 191 | Табл. 3, CatBoost A: Δприбыли | 0,75 | 0.750248 | reports/tables/stats_bootstrap_diff.csv |
-| 192 | Табл. 3, CatBoost A: p_holm прибыли (bootstrap) | 0,1720 | 0.172 | reports/tables/stats_bootstrap_diff.csv |
-| 193 | Табл. 3, CatBoost A: p_holm МакНемара | 0,0006 | 0.00063306 | reports/tables/stats_mcnemar_holm.csv |
-| 194 | Табл. 3, CatBoost A: p_holm t-теста (ROC-AUC) | 0,1478 | 0.1478259 | reports/tables/stats_resampled_ttest.csv |
-| 195 | Табл. 3, CatBoost B: ΔROC-AUC | 0,0053 | 0.005282 | reports/tables/stats_bootstrap_diff.csv |
-| 196 | Табл. 3, CatBoost B: p_holm ROC-AUC (bootstrap) | 0,1896 | 0.1896 | reports/tables/stats_bootstrap_diff.csv |
-| 197 | Табл. 3, CatBoost B: ΔPR-AUC | 0,0394 | 0.039363 | reports/tables/stats_bootstrap_diff.csv |
-| 198 | Табл. 3, CatBoost B: p_holm PR-AUC (bootstrap) | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
-| 199 | Табл. 3, CatBoost B: Δприбыли | 0,73 | 0.73484 | reports/tables/stats_bootstrap_diff.csv |
-| 200 | Табл. 3, CatBoost B: p_holm прибыли (bootstrap) | 0,1720 | 0.172 | reports/tables/stats_bootstrap_diff.csv |
-| 201 | Табл. 3, CatBoost B: p_holm МакНемара | 0,0722 | 0.07223793 | reports/tables/stats_mcnemar_holm.csv |
-| 202 | Табл. 3, CatBoost B: p_holm t-теста (ROC-AUC) | 0,1478 | 0.1478259 | reports/tables/stats_resampled_ttest.csv |
-| 203 | XGBoost A минус logreg: ДИ ΔROC-AUC, нижняя граница | 0,0003 | 0.000291 | reports/tables/stats_bootstrap_diff.csv |
-| 204 | XGBoost A минус logreg: ДИ ΔROC-AUC, верхняя граница | 0,0125 | 0.012516 | reports/tables/stats_bootstrap_diff.csv |
-| 205 | XGBoost A минус logreg: p ΔROC-AUC (до Холма) | 0,0412 | 0.0412 | reports/tables/stats_bootstrap_diff.csv |
-| 206 | XGBoost A минус logreg: ДИ ΔPR-AUC, нижняя граница | 0,0171 | 0.017122 | reports/tables/stats_bootstrap_diff.csv |
-| 207 | XGBoost A минус logreg: ДИ ΔPR-AUC, верхняя граница | 0,0609 | 0.060946 | reports/tables/stats_bootstrap_diff.csv |
-| 208 | XGBoost A минус logreg: p ΔPR-AUC (до Холма) | 0,0008 | 0.0008 | reports/tables/stats_bootstrap_diff.csv |
-| 209 | XGBoost A минус logreg: ДИ Δприбыли, нижняя граница | 0,32 | 0.319375 | reports/tables/stats_bootstrap_diff.csv |
-| 210 | XGBoost A минус logreg: ДИ Δприбыли, верхняя граница | 2,09 | 2.093683 | reports/tables/stats_bootstrap_diff.csv |
-| 211 | XGBoost A минус logreg: p Δприбыли (до Холма) | 0,0084 | 0.0084 | reports/tables/stats_bootstrap_diff.csv |
-| 212 | Bootstrap: минимальный p_holm ROC-AUC в H1 | 0,1296 | 0.1296 | reports/tables/stats_bootstrap_diff.csv |
-| 213 | Bootstrap: максимальный p_holm ROC-AUC в H1 | 0,1896 | 0.1896 | reports/tables/stats_bootstrap_diff.csv |
-| 214 | Bootstrap: минимальный p_holm PR-AUC в H1 | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
-| 215 | Bootstrap: максимальный p_holm PR-AUC в H1 | 0,0032 | 0.0032 | reports/tables/stats_bootstrap_diff.csv |
-| 216 | Bootstrap: максимальный p_holm прибыли в H1 | 0,1720 | 0.172 | reports/tables/stats_bootstrap_diff.csv |
-| 217 | Bootstrap: p_holm ROC-AUC в H2 | 1,0000 | 1.0 | reports/tables/stats_bootstrap_diff.csv |
-| 218 | Bootstrap: минимальный p_holm прибыли в H3 | 0,3144 | 0.3144 | reports/tables/stats_bootstrap_diff.csv |
-| 219 | Bootstrap: минимальный p ΔROC-AUC в H3 (до Холма) | 0,2292 | 0.2292 | reports/tables/stats_bootstrap_diff.csv |
-| 220 | МакНемар: минимальный p_holm H1 | 0,00004 | 4.346e-05 | reports/tables/stats_mcnemar_holm.csv |
-| 221 | МакНемар: максимальный p_holm значимых пар H1 | 0,0117 | 0.01174142 | reports/tables/stats_mcnemar_holm.csv |
-| 222 | МакНемар: p_holm CatBoost B против logreg | 0,0722 | 0.07223793 | reports/tables/stats_mcnemar_holm.csv |
-| 223 | МакНемар: минимальный p_holm H2 | 0,1095 | 0.1094502 | reports/tables/stats_mcnemar_holm.csv |
-| 224 | МакНемар: минимальный p_holm H3 | 0,0680 | 0.06798591 | reports/tables/stats_mcnemar_holm.csv |
-| 225 | МакНемар: значимых пар бустинг–logreg после Холма | 5 из 6 | 5 пар из 6 | README.md |
-| 226 | Табл. 4, XGBoost A: порог при success_rate 0,3 | 0,36 | 0.36 | reports/tables/business_sensitivity.csv |
-| 227 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,1 | 0,00 | 0.0 | reports/tables/business_sensitivity.csv |
-| 228 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,2 | 3,55 | 3.5486 | reports/tables/business_sensitivity.csv |
-| 229 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,3 | 11,92 | 11.9233 | reports/tables/business_sensitivity.csv |
-| 230 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,4 | 21,36 | 21.3627 | reports/tables/business_sensitivity.csv |
-| 231 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,5 | 32,47 | 32.4698 | reports/tables/business_sensitivity.csv |
-| 232 | Табл. 4, LightGBM B: порог при success_rate 0,3 | 0,32 | 0.32 | reports/tables/business_sensitivity.csv |
-| 233 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,1 | 0,00 | 0.0 | reports/tables/business_sensitivity.csv |
-| 234 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,2 | 3,66 | 3.6551 | reports/tables/business_sensitivity.csv |
-| 235 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,3 | 11,99 | 11.9943 | reports/tables/business_sensitivity.csv |
-| 236 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,4 | 21,43 | 21.4336 | reports/tables/business_sensitivity.csv |
-| 237 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,5 | 32,68 | 32.6828 | reports/tables/business_sensitivity.csv |
-| 238 | Табл. 4, CatBoost A: порог при success_rate 0,3 | 0,36 | 0.36 | reports/tables/business_sensitivity.csv |
-| 239 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,1 | 0,00 | 0.0 | reports/tables/business_sensitivity.csv |
-| 240 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,2 | 3,48 | 3.4776 | reports/tables/business_sensitivity.csv |
-| 241 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,3 | 11,46 | 11.462 | reports/tables/business_sensitivity.csv |
-| 242 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,4 | 21,54 | 21.5401 | reports/tables/business_sensitivity.csv |
-| 243 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,5 | 32,54 | 32.5408 | reports/tables/business_sensitivity.csv |
-| 244 | Табл. 4, LogisticRegression A: порог при success_rate 0,3 | 0,32 | 0.32 | reports/tables/business_sensitivity.csv |
-| 245 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,1 | 0,00 | 0.0 | reports/tables/business_sensitivity.csv |
-| 246 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,2 | 3,16 | 3.1583 | reports/tables/business_sensitivity.csv |
-| 247 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,3 | 10,72 | 10.7168 | reports/tables/business_sensitivity.csv |
-| 248 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,4 | 21,15 | 21.1498 | reports/tables/business_sensitivity.csv |
-| 249 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,5 | 33,18 | 33.1796 | reports/tables/business_sensitivity.csv |
-| 250 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,1 | -36,73 | -36.7282 | reports/tables/business_sensitivity.csv |
-| 251 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,2 | -23,46 | -23.4564 | reports/tables/business_sensitivity.csv |
-| 252 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,3 | -10,18 | -10.1845 | reports/tables/business_sensitivity.csv |
-| 253 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,4 | 3,09 | 3.0873 | reports/tables/business_sensitivity.csv |
-| 254 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,5 | 16,36 | 16.3591 | reports/tables/business_sensitivity.csv |
-| 255 | Порог XGBoost A при success_rate 0,1 | 0,89 | 0.89 | reports/tables/business_sensitivity.csv |
-| 256 | Порог XGBoost A при success_rate 0,5 | 0,22 | 0.22 | reports/tables/business_sensitivity.csv |
-| 257 | Порог logreg при success_rate 0,1 | 0,85 | 0.85 | reports/tables/business_sensitivity.csv |
-| 258 | Порог logreg при success_rate 0,5 | 0,17 | 0.17 | reports/tables/business_sensitivity.csv |
-| 259 | Контактов XGBoost A при success_rate 0,1 | 2 | 2 | reports/tables/business_sensitivity.csv |
-| 260 | Контактов XGBoost A при success_rate 0,5 | 650 | 650 | reports/tables/business_sensitivity.csv |
-| 261 | Контактов logreg при success_rate 0,1 | 1 | 1 | reports/tables/business_sensitivity.csv |
-| 262 | Контактов logreg при success_rate 0,5 | 745 | 745 | reports/tables/business_sensitivity.csv |
-| 263 | SHAP, XGBoost A, признак Contract (ранг 1) | 0,63 | 0.632325 | reports/tables/shap_top_features.csv |
-| 264 | SHAP, XGBoost A, признак tenure (ранг 2) | 0,58 | 0.582673 | reports/tables/shap_top_features.csv |
-| 265 | SHAP, XGBoost A, признак InternetService (ранг 3) | 0,32 | 0.315893 | reports/tables/shap_top_features.csv |
-| 266 | SHAP, XGBoost A, признак OnlineSecurity (ранг 4) | 0,23 | 0.233447 | reports/tables/shap_top_features.csv |
-| 267 | SHAP, XGBoost A, признак MonthlyCharges (ранг 5) | 0,22 | 0.221827 | reports/tables/shap_top_features.csv |
-| 268 | SHAP, LightGBM A, признак Contract (ранг 1) | 0,66 | 0.659678 | reports/tables/shap_top_features.csv |
-| 269 | SHAP, LightGBM A, признак tenure (ранг 2) | 0,50 | 0.502992 | reports/tables/shap_top_features.csv |
-| 270 | SHAP, LightGBM A, признак InternetService (ранг 3) | 0,36 | 0.364214 | reports/tables/shap_top_features.csv |
-| 271 | SHAP, LightGBM A, признак OnlineSecurity (ранг 4) | 0,24 | 0.235886 | reports/tables/shap_top_features.csv |
-| 272 | SHAP, LightGBM A, признак PaperlessBilling (ранг 5) | 0,15 | 0.153002 | reports/tables/shap_top_features.csv |
-| 273 | SHAP, CatBoost A, признак Contract (ранг 1) | 0,50 | 0.500602 | reports/tables/shap_top_features.csv |
-| 274 | SHAP, CatBoost A, признак InternetService (ранг 2) | 0,44 | 0.442737 | reports/tables/shap_top_features.csv |
-| 275 | SHAP, CatBoost A, признак tenure (ранг 3) | 0,42 | 0.416078 | reports/tables/shap_top_features.csv |
-| 276 | SHAP, CatBoost A, признак OnlineSecurity (ранг 4) | 0,22 | 0.220069 | reports/tables/shap_top_features.csv |
-| 277 | SHAP, CatBoost A, признак PaymentMethod (ранг 5) | 0,20 | 0.199199 | reports/tables/shap_top_features.csv |
-| 278 | SHAP, CatBoost B, признак tenure (ранг 1) | 0,57 | 0.570349 | reports/tables/shap_top_features.csv |
-| 279 | SHAP, CatBoost B, признак Contract (ранг 2) | 0,56 | 0.560486 | reports/tables/shap_top_features.csv |
-| 280 | SHAP, CatBoost B, признак MonthlyCharges (ранг 3) | 0,54 | 0.535184 | reports/tables/shap_top_features.csv |
-| 281 | SHAP, CatBoost B, признак OnlineSecurity (ранг 4) | 0,21 | 0.208567 | reports/tables/shap_top_features.csv |
-| 282 | SHAP, CatBoost B, признак TechSupport (ранг 5) | 0,19 | 0.189934 | reports/tables/shap_top_features.csv |
-| 283 | SHAP, LogisticRegression A, признак MonthlyCharges (ранг 1) | 2,04 | 2.042206 | reports/tables/shap_top_features.csv |
-| 284 | SHAP, LogisticRegression A, признак InternetService (ранг 2) | 1,22 | 1.221956 | reports/tables/shap_top_features.csv |
-| 285 | SHAP, LogisticRegression A, признак tenure (ранг 3) | 1,17 | 1.165815 | reports/tables/shap_top_features.csv |
-| 286 | SHAP, LogisticRegression A, признак Contract (ранг 4) | 0,52 | 0.520261 | reports/tables/shap_top_features.csv |
-| 287 | SHAP, LogisticRegression A, признак StreamingMovies (ранг 5) | 0,50 | 0.504027 | reports/tables/shap_top_features.csv |
-| 288 | Спирмен между важностями: минимум | 0,56 | 0.5573 | reports/tables/shap_spearman.csv |
-| 289 | Спирмен между важностями: максимум | 0,95 | 0.9522 | reports/tables/shap_spearman.csv |
-| 290 | Спирмен: доля пар с p < 0,05 | 10 из 10 | 10 из 10 | reports/logs/explain_manual.log |
-| 291 | Пересечение топ-5: среднее | 3,5 | 3.5 | reports/logs/explain_manual.log |
-| 292 | Доля топ-8 признаков в сумме SHAP, XGBoost A | 82,2 % | 82.2 % | reports/logs/figures_bw.log |
-| 293 | Доля топ-8 признаков в сумме SHAP, LightGBM A | 84,2 % | 84.2 % | reports/logs/figures_bw.log |
-| 294 | Доля топ-8 признаков в сумме SHAP, CatBoost A | 77,8 % | 77.8 % | reports/logs/figures_bw.log |
-| 295 | Доля топ-8 признаков в сумме SHAP, LogisticRegression A | 69,0 % | 69.0 % | reports/logs/figures_bw.log |
-| 296 | Время обучения финальных моделей на train, с (максимум) | 46,9 | 46.9 | Readme.md |
-| 297 | Время обучения финальных моделей на train, с (минимум) | 0,0 | 0.0 | Readme.md |
-| 298 | Время инференса на тесте, с (минимум) | 0,0116 | 0.0116 | Readme.md |
-| 299 | Время инференса на тесте, с (максимум) | 0,0406 | 0.0406 | Readme.md |
+| 127 | CV ROC-AUC, минимум у бустингов | 0,8489 | 0.848896 | reports/tables/stats_resampled_ttest.csv |
+| 128 | CV ROC-AUC, максимум у бустингов | 0,8506 | 0.850586 | reports/tables/stats_resampled_ttest.csv |
+| 129 | CV ROC-AUC, logreg_tuned | 0,8460 | 0.845967 | reports/tables/stats_resampled_ttest.csv |
+| 130 | CV PR-AUC, минимум у бустингов | 0,6677 | 0.667653 | reports/tables/stats_resampled_ttest.csv |
+| 131 | CV PR-AUC, максимум у бустингов | 0,6714 | 0.671401 | reports/tables/stats_resampled_ttest.csv |
+| 132 | CV PR-AUC, logreg_tuned | 0,6586 | 0.658636 | reports/tables/stats_resampled_ttest.csv |
+| 133 | Разброс ROC-AUC по фолдам CV (минимум std) | 0,0113 | 0.0113 | reports/logs/figures_bw.log |
+| 134 | Разброс ROC-AUC по фолдам CV (максимум std) | 0,0129 | 0.0129 | reports/logs/figures_bw.log |
+| 135 | t-тест ROC-AUC: средняя разность XGBoost A минус logreg | 0,0046 | 0.004619 | reports/tables/stats_resampled_ttest.csv |
+| 136 | t-тест ROC-AUC: минимальный p_holm | 0,1134 | 0.11337495 | reports/tables/stats_resampled_ttest.csv |
+| 137 | t-тест PR-AUC: минимальный p_holm | 0,1673 | 0.16733757 | reports/tables/stats_resampled_ttest.csv |
+| 138 | t-тест ROC-AUC: минимальный p_holm в H3 | 0,8041 | 0.80409269 | reports/tables/stats_resampled_ttest.csv |
+| 139 | t-тест PR-AUC: минимальный p_holm в H3 | 0,5716 | 0.57161923 | reports/tables/stats_resampled_ttest.csv |
+| 140 | t-тест ROC-AUC: минимальный p_holm в H2 | 0,9525 | 0.9524708 | reports/tables/stats_resampled_ttest.csv |
+| 141 | t-тест ROC-AUC, значимых пар после Холма | 0 из 15 | 0 из 15 | reports/logs/stats_manual.log |
+| 142 | t-тест PR-AUC, значимых пар после Холма | 0 из 15 | 0 из 15 | reports/logs/stats_manual.log |
+| 143 | Bootstrap-выборок на тесте | 5000 | 5000 | reports/logs/stats_manual.log |
+| 144 | Bootstrap-ДИ ROC-AUC XGBoost A: нижняя граница | 0,8249 | 0.824907 | reports/tables/stats_bootstrap_ci.csv |
+| 145 | Bootstrap-ДИ ROC-AUC XGBoost A: верхняя граница | 0,8677 | 0.867673 | reports/tables/stats_bootstrap_ci.csv |
+| 146 | Bootstrap-ДИ ROC-AUC logreg: нижняя граница | 0,8180 | 0.818015 | reports/tables/stats_bootstrap_ci.csv |
+| 147 | Bootstrap-ДИ ROC-AUC logreg: верхняя граница | 0,8617 | 0.8617 | reports/tables/stats_bootstrap_ci.csv |
+| 148 | Ширина bootstrap-ДИ ROC-AUC | 0,043 | 0.0430 | reports/logs/figures_bw.log |
+| 149 | Bootstrap-ДИ прибыли XGBoost A: нижняя граница | 9,51 | 9.510291 | reports/tables/stats_bootstrap_ci.csv |
+| 150 | Bootstrap-ДИ прибыли XGBoost A: верхняя граница | 14,30 | 14.300923 | reports/tables/stats_bootstrap_ci.csv |
+| 151 | Bootstrap-ДИ прибыли logreg: нижняя граница | 8,16 | 8.161817 | reports/tables/stats_bootstrap_ci.csv |
+| 152 | Bootstrap-ДИ прибыли logreg: верхняя граница | 13,17 | 13.166253 | reports/tables/stats_bootstrap_ci.csv |
+| 153 | Табл. 3, XGBoost A: ΔROC-AUC | 0,0064 | 0.006416 | reports/tables/stats_bootstrap_diff.csv |
+| 154 | Табл. 3, XGBoost A: p_holm ROC-AUC (bootstrap) | 0,1648 | 0.1648 | reports/tables/stats_bootstrap_diff.csv |
+| 155 | Табл. 3, XGBoost A: ΔPR-AUC | 0,0391 | 0.039067 | reports/tables/stats_bootstrap_diff.csv |
+| 156 | Табл. 3, XGBoost A: p_holm PR-AUC (bootstrap) | 0,0016 | 0.0016 | reports/tables/stats_bootstrap_diff.csv |
+| 157 | Табл. 3, XGBoost A: Δприбыли | 1,20 | 1.200731 | reports/tables/stats_bootstrap_diff.csv |
+| 158 | Табл. 3, XGBoost A: p_holm прибыли (bootstrap) | 0,0252 | 0.0252 | reports/tables/stats_bootstrap_diff.csv |
+| 159 | Табл. 3, XGBoost A: p_holm МакНемара | 0,0006 | 0.00063306 | reports/tables/stats_mcnemar_holm.csv |
+| 160 | Табл. 3, XGBoost A: p_holm t-теста (ROC-AUC) | 0,1134 | 0.11337495 | reports/tables/stats_resampled_ttest.csv |
+| 161 | Табл. 3, XGBoost B: ΔROC-AUC | 0,0063 | 0.006345 | reports/tables/stats_bootstrap_diff.csv |
+| 162 | Табл. 3, XGBoost B: p_holm ROC-AUC (bootstrap) | 0,1460 | 0.146 | reports/tables/stats_bootstrap_diff.csv |
+| 163 | Табл. 3, XGBoost B: ΔPR-AUC | 0,0383 | 0.038335 | reports/tables/stats_bootstrap_diff.csv |
+| 164 | Табл. 3, XGBoost B: p_holm PR-AUC (bootstrap) | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
+| 165 | Табл. 3, XGBoost B: Δприбыли | 1,24 | 1.237786 | reports/tables/stats_bootstrap_diff.csv |
+| 166 | Табл. 3, XGBoost B: p_holm прибыли (bootstrap) | 0,0144 | 0.0144 | reports/tables/stats_bootstrap_diff.csv |
+| 167 | Табл. 3, XGBoost B: p_holm МакНемара | 0,0006 | 0.00063306 | reports/tables/stats_mcnemar_holm.csv |
+| 168 | Табл. 3, XGBoost B: p_holm t-теста (ROC-AUC) | 0,1433 | 0.14328243 | reports/tables/stats_resampled_ttest.csv |
+| 169 | Табл. 3, LightGBM A: ΔROC-AUC | 0,0050 | 0.004984 | reports/tables/stats_bootstrap_diff.csv |
+| 170 | Табл. 3, LightGBM A: p_holm ROC-AUC (bootstrap) | 0,1896 | 0.1896 | reports/tables/stats_bootstrap_diff.csv |
+| 171 | Табл. 3, LightGBM A: ΔPR-AUC | 0,0395 | 0.039457 | reports/tables/stats_bootstrap_diff.csv |
+| 172 | Табл. 3, LightGBM A: p_holm PR-AUC (bootstrap) | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
+| 173 | Табл. 3, LightGBM A: Δприбыли | 1,17 | 1.169397 | reports/tables/stats_bootstrap_diff.csv |
+| 174 | Табл. 3, LightGBM A: p_holm прибыли (bootstrap) | 0,0224 | 0.0224 | reports/tables/stats_bootstrap_diff.csv |
+| 175 | Табл. 3, LightGBM A: p_holm МакНемара | 0,00004 | 4.346e-05 | reports/tables/stats_mcnemar_holm.csv |
+| 176 | Табл. 3, LightGBM A: p_holm t-теста (ROC-AUC) | 0,1478 | 0.1478259 | reports/tables/stats_resampled_ttest.csv |
+| 177 | Табл. 3, LightGBM B: ΔROC-AUC | 0,0066 | 0.006577 | reports/tables/stats_bootstrap_diff.csv |
+| 178 | Табл. 3, LightGBM B: p_holm ROC-AUC (bootstrap) | 0,1648 | 0.1648 | reports/tables/stats_bootstrap_diff.csv |
+| 179 | Табл. 3, LightGBM B: ΔPR-AUC | 0,0342 | 0.034232 | reports/tables/stats_bootstrap_diff.csv |
+| 180 | Табл. 3, LightGBM B: p_holm PR-AUC (bootstrap) | 0,0032 | 0.0032 | reports/tables/stats_bootstrap_diff.csv |
+| 181 | Табл. 3, LightGBM B: Δприбыли | 1,28 | 1.277913 | reports/tables/stats_bootstrap_diff.csv |
+| 182 | Табл. 3, LightGBM B: p_holm прибыли (bootstrap) | 0,0144 | 0.0144 | reports/tables/stats_bootstrap_diff.csv |
+| 183 | Табл. 3, LightGBM B: p_holm МакНемара | 0,0117 | 0.01174142 | reports/tables/stats_mcnemar_holm.csv |
+| 184 | Табл. 3, LightGBM B: p_holm t-теста (ROC-AUC) | 0,1478 | 0.1478259 | reports/tables/stats_resampled_ttest.csv |
+| 185 | Табл. 3, CatBoost A: ΔROC-AUC | 0,0063 | 0.006251 | reports/tables/stats_bootstrap_diff.csv |
+| 186 | Табл. 3, CatBoost A: p_holm ROC-AUC (bootstrap) | 0,1296 | 0.1296 | reports/tables/stats_bootstrap_diff.csv |
+| 187 | Табл. 3, CatBoost A: ΔPR-AUC | 0,0386 | 0.038638 | reports/tables/stats_bootstrap_diff.csv |
+| 188 | Табл. 3, CatBoost A: p_holm PR-AUC (bootstrap) | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
+| 189 | Табл. 3, CatBoost A: Δприбыли | 0,75 | 0.750248 | reports/tables/stats_bootstrap_diff.csv |
+| 190 | Табл. 3, CatBoost A: p_holm прибыли (bootstrap) | 0,1720 | 0.172 | reports/tables/stats_bootstrap_diff.csv |
+| 191 | Табл. 3, CatBoost A: p_holm МакНемара | 0,0006 | 0.00063306 | reports/tables/stats_mcnemar_holm.csv |
+| 192 | Табл. 3, CatBoost A: p_holm t-теста (ROC-AUC) | 0,1478 | 0.1478259 | reports/tables/stats_resampled_ttest.csv |
+| 193 | Табл. 3, CatBoost B: ΔROC-AUC | 0,0053 | 0.005282 | reports/tables/stats_bootstrap_diff.csv |
+| 194 | Табл. 3, CatBoost B: p_holm ROC-AUC (bootstrap) | 0,1896 | 0.1896 | reports/tables/stats_bootstrap_diff.csv |
+| 195 | Табл. 3, CatBoost B: ΔPR-AUC | 0,0394 | 0.039363 | reports/tables/stats_bootstrap_diff.csv |
+| 196 | Табл. 3, CatBoost B: p_holm PR-AUC (bootstrap) | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
+| 197 | Табл. 3, CatBoost B: Δприбыли | 0,73 | 0.73484 | reports/tables/stats_bootstrap_diff.csv |
+| 198 | Табл. 3, CatBoost B: p_holm прибыли (bootstrap) | 0,1720 | 0.172 | reports/tables/stats_bootstrap_diff.csv |
+| 199 | Табл. 3, CatBoost B: p_holm МакНемара | 0,0722 | 0.07223793 | reports/tables/stats_mcnemar_holm.csv |
+| 200 | Табл. 3, CatBoost B: p_holm t-теста (ROC-AUC) | 0,1478 | 0.1478259 | reports/tables/stats_resampled_ttest.csv |
+| 201 | XGBoost A минус logreg: ДИ ΔROC-AUC, нижняя граница | 0,0003 | 0.000291 | reports/tables/stats_bootstrap_diff.csv |
+| 202 | XGBoost A минус logreg: ДИ ΔROC-AUC, верхняя граница | 0,0125 | 0.012516 | reports/tables/stats_bootstrap_diff.csv |
+| 203 | XGBoost A минус logreg: p ΔROC-AUC (до Холма) | 0,0412 | 0.0412 | reports/tables/stats_bootstrap_diff.csv |
+| 204 | XGBoost A минус logreg: ДИ ΔPR-AUC, нижняя граница | 0,0171 | 0.017122 | reports/tables/stats_bootstrap_diff.csv |
+| 205 | XGBoost A минус logreg: ДИ ΔPR-AUC, верхняя граница | 0,0609 | 0.060946 | reports/tables/stats_bootstrap_diff.csv |
+| 206 | XGBoost A минус logreg: p ΔPR-AUC (до Холма) | 0,0008 | 0.0008 | reports/tables/stats_bootstrap_diff.csv |
+| 207 | XGBoost A минус logreg: ДИ Δприбыли, нижняя граница | 0,32 | 0.319375 | reports/tables/stats_bootstrap_diff.csv |
+| 208 | XGBoost A минус logreg: ДИ Δприбыли, верхняя граница | 2,09 | 2.093683 | reports/tables/stats_bootstrap_diff.csv |
+| 209 | XGBoost A минус logreg: p Δприбыли (до Холма) | 0,0084 | 0.0084 | reports/tables/stats_bootstrap_diff.csv |
+| 210 | Bootstrap: минимальный p_holm ROC-AUC в H1 | 0,1296 | 0.1296 | reports/tables/stats_bootstrap_diff.csv |
+| 211 | Bootstrap: максимальный p_holm ROC-AUC в H1 | 0,1896 | 0.1896 | reports/tables/stats_bootstrap_diff.csv |
+| 212 | Bootstrap: минимальный p_holm PR-AUC в H1 | 0,0012 | 0.0012 | reports/tables/stats_bootstrap_diff.csv |
+| 213 | Bootstrap: максимальный p_holm PR-AUC в H1 | 0,0032 | 0.0032 | reports/tables/stats_bootstrap_diff.csv |
+| 214 | Bootstrap: максимальный p_holm прибыли в H1 | 0,1720 | 0.172 | reports/tables/stats_bootstrap_diff.csv |
+| 215 | Bootstrap: p_holm ROC-AUC в H2 | 1,0000 | 1.0 | reports/tables/stats_bootstrap_diff.csv |
+| 216 | Bootstrap: минимальный p_holm прибыли в H3 | 0,3144 | 0.3144 | reports/tables/stats_bootstrap_diff.csv |
+| 217 | Bootstrap: минимальный p ΔROC-AUC в H3 (до Холма) | 0,2292 | 0.2292 | reports/tables/stats_bootstrap_diff.csv |
+| 218 | МакНемар: минимальный p_holm H1 | 0,00004 | 4.346e-05 | reports/tables/stats_mcnemar_holm.csv |
+| 219 | МакНемар: максимальный p_holm значимых пар H1 | 0,0117 | 0.01174142 | reports/tables/stats_mcnemar_holm.csv |
+| 220 | МакНемар: p_holm CatBoost B против logreg | 0,0722 | 0.07223793 | reports/tables/stats_mcnemar_holm.csv |
+| 221 | МакНемар: минимальный p_holm H2 | 0,1095 | 0.1094502 | reports/tables/stats_mcnemar_holm.csv |
+| 222 | МакНемар: минимальный p_holm H3 | 0,0680 | 0.06798591 | reports/tables/stats_mcnemar_holm.csv |
+| 223 | МакНемар: значимых пар бустинг–logreg после Холма | 5 из 6 | 5 пар из 6 | README.md |
+| 224 | Табл. 4, XGBoost A: порог при success_rate 0,3 | 0,36 | 0.36 | reports/tables/business_sensitivity.csv |
+| 225 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,1 | 0,00 | 0.0 | reports/tables/business_sensitivity.csv |
+| 226 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,2 | 3,55 | 3.5486 | reports/tables/business_sensitivity.csv |
+| 227 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,3 | 11,92 | 11.9233 | reports/tables/business_sensitivity.csv |
+| 228 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,4 | 21,36 | 21.3627 | reports/tables/business_sensitivity.csv |
+| 229 | Табл. 4, XGBoost A: прибыль на клиента при success_rate 0,5 | 32,47 | 32.4698 | reports/tables/business_sensitivity.csv |
+| 230 | Табл. 4, LightGBM B: порог при success_rate 0,3 | 0,32 | 0.32 | reports/tables/business_sensitivity.csv |
+| 231 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,1 | 0,00 | 0.0 | reports/tables/business_sensitivity.csv |
+| 232 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,2 | 3,66 | 3.6551 | reports/tables/business_sensitivity.csv |
+| 233 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,3 | 11,99 | 11.9943 | reports/tables/business_sensitivity.csv |
+| 234 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,4 | 21,43 | 21.4336 | reports/tables/business_sensitivity.csv |
+| 235 | Табл. 4, LightGBM B: прибыль на клиента при success_rate 0,5 | 32,68 | 32.6828 | reports/tables/business_sensitivity.csv |
+| 236 | Табл. 4, CatBoost A: порог при success_rate 0,3 | 0,36 | 0.36 | reports/tables/business_sensitivity.csv |
+| 237 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,1 | 0,00 | 0.0 | reports/tables/business_sensitivity.csv |
+| 238 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,2 | 3,48 | 3.4776 | reports/tables/business_sensitivity.csv |
+| 239 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,3 | 11,46 | 11.462 | reports/tables/business_sensitivity.csv |
+| 240 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,4 | 21,54 | 21.5401 | reports/tables/business_sensitivity.csv |
+| 241 | Табл. 4, CatBoost A: прибыль на клиента при success_rate 0,5 | 32,54 | 32.5408 | reports/tables/business_sensitivity.csv |
+| 242 | Табл. 4, LogisticRegression A: порог при success_rate 0,3 | 0,32 | 0.32 | reports/tables/business_sensitivity.csv |
+| 243 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,1 | 0,00 | 0.0 | reports/tables/business_sensitivity.csv |
+| 244 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,2 | 3,16 | 3.1583 | reports/tables/business_sensitivity.csv |
+| 245 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,3 | 10,72 | 10.7168 | reports/tables/business_sensitivity.csv |
+| 246 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,4 | 21,15 | 21.1498 | reports/tables/business_sensitivity.csv |
+| 247 | Табл. 4, LogisticRegression A: прибыль на клиента при success_rate 0,5 | 33,18 | 33.1796 | reports/tables/business_sensitivity.csv |
+| 248 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,1 | -36,73 | -36.7282 | reports/tables/business_sensitivity.csv |
+| 249 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,2 | -23,46 | -23.4564 | reports/tables/business_sensitivity.csv |
+| 250 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,3 | -10,18 | -10.1845 | reports/tables/business_sensitivity.csv |
+| 251 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,4 | 3,09 | 3.0873 | reports/tables/business_sensitivity.csv |
+| 252 | Табл. 4, Контактировать всех: прибыль на клиента при success_rate 0,5 | 16,36 | 16.3591 | reports/tables/business_sensitivity.csv |
+| 253 | Порог XGBoost A при success_rate 0,1 | 0,89 | 0.89 | reports/tables/business_sensitivity.csv |
+| 254 | Порог XGBoost A при success_rate 0,5 | 0,22 | 0.22 | reports/tables/business_sensitivity.csv |
+| 255 | Порог logreg при success_rate 0,1 | 0,85 | 0.85 | reports/tables/business_sensitivity.csv |
+| 256 | Порог logreg при success_rate 0,5 | 0,17 | 0.17 | reports/tables/business_sensitivity.csv |
+| 257 | Контактов XGBoost A при success_rate 0,1 | 2 | 2 | reports/tables/business_sensitivity.csv |
+| 258 | Контактов XGBoost A при success_rate 0,5 | 650 | 650 | reports/tables/business_sensitivity.csv |
+| 259 | Контактов logreg при success_rate 0,1 | 1 | 1 | reports/tables/business_sensitivity.csv |
+| 260 | Контактов logreg при success_rate 0,5 | 745 | 745 | reports/tables/business_sensitivity.csv |
+| 261 | SHAP, XGBoost A, признак Contract (ранг 1) | 0,63 | 0.632325 | reports/tables/shap_top_features.csv |
+| 262 | SHAP, XGBoost A, признак tenure (ранг 2) | 0,58 | 0.582673 | reports/tables/shap_top_features.csv |
+| 263 | SHAP, XGBoost A, признак InternetService (ранг 3) | 0,32 | 0.315893 | reports/tables/shap_top_features.csv |
+| 264 | SHAP, XGBoost A, признак OnlineSecurity (ранг 4) | 0,23 | 0.233447 | reports/tables/shap_top_features.csv |
+| 265 | SHAP, XGBoost A, признак MonthlyCharges (ранг 5) | 0,22 | 0.221827 | reports/tables/shap_top_features.csv |
+| 266 | SHAP, LightGBM A, признак Contract (ранг 1) | 0,66 | 0.659678 | reports/tables/shap_top_features.csv |
+| 267 | SHAP, LightGBM A, признак tenure (ранг 2) | 0,50 | 0.502992 | reports/tables/shap_top_features.csv |
+| 268 | SHAP, LightGBM A, признак InternetService (ранг 3) | 0,36 | 0.364214 | reports/tables/shap_top_features.csv |
+| 269 | SHAP, LightGBM A, признак OnlineSecurity (ранг 4) | 0,24 | 0.235886 | reports/tables/shap_top_features.csv |
+| 270 | SHAP, LightGBM A, признак PaperlessBilling (ранг 5) | 0,15 | 0.153002 | reports/tables/shap_top_features.csv |
+| 271 | SHAP, CatBoost A, признак Contract (ранг 1) | 0,50 | 0.500602 | reports/tables/shap_top_features.csv |
+| 272 | SHAP, CatBoost A, признак InternetService (ранг 2) | 0,44 | 0.442737 | reports/tables/shap_top_features.csv |
+| 273 | SHAP, CatBoost A, признак tenure (ранг 3) | 0,42 | 0.416078 | reports/tables/shap_top_features.csv |
+| 274 | SHAP, CatBoost A, признак OnlineSecurity (ранг 4) | 0,22 | 0.220069 | reports/tables/shap_top_features.csv |
+| 275 | SHAP, CatBoost A, признак PaymentMethod (ранг 5) | 0,20 | 0.199199 | reports/tables/shap_top_features.csv |
+| 276 | SHAP, CatBoost B, признак tenure (ранг 1) | 0,57 | 0.570349 | reports/tables/shap_top_features.csv |
+| 277 | SHAP, CatBoost B, признак Contract (ранг 2) | 0,56 | 0.560486 | reports/tables/shap_top_features.csv |
+| 278 | SHAP, CatBoost B, признак MonthlyCharges (ранг 3) | 0,54 | 0.535184 | reports/tables/shap_top_features.csv |
+| 279 | SHAP, CatBoost B, признак OnlineSecurity (ранг 4) | 0,21 | 0.208567 | reports/tables/shap_top_features.csv |
+| 280 | SHAP, CatBoost B, признак TechSupport (ранг 5) | 0,19 | 0.189934 | reports/tables/shap_top_features.csv |
+| 281 | SHAP, LogisticRegression A, признак MonthlyCharges (ранг 1) | 2,04 | 2.042206 | reports/tables/shap_top_features.csv |
+| 282 | SHAP, LogisticRegression A, признак InternetService (ранг 2) | 1,22 | 1.221956 | reports/tables/shap_top_features.csv |
+| 283 | SHAP, LogisticRegression A, признак tenure (ранг 3) | 1,17 | 1.165815 | reports/tables/shap_top_features.csv |
+| 284 | SHAP, LogisticRegression A, признак Contract (ранг 4) | 0,52 | 0.520261 | reports/tables/shap_top_features.csv |
+| 285 | SHAP, LogisticRegression A, признак StreamingMovies (ранг 5) | 0,50 | 0.504027 | reports/tables/shap_top_features.csv |
+| 286 | Спирмен между важностями: минимум | 0,56 | 0.5573 | reports/tables/shap_spearman.csv |
+| 287 | Спирмен между важностями: максимум | 0,95 | 0.9522 | reports/tables/shap_spearman.csv |
+| 288 | Спирмен: доля пар с p < 0,05 | 10 из 10 | 10 из 10 | reports/logs/explain_manual.log |
+| 289 | Пересечение топ-5: среднее | 3,5 | 3.5 | reports/logs/explain_manual.log |
+| 290 | Доля топ-8 признаков в сумме SHAP, XGBoost A | 82,2 % | 82.2 % | reports/logs/figures_bw.log |
+| 291 | Доля топ-8 признаков в сумме SHAP, LightGBM A | 84,2 % | 84.2 % | reports/logs/figures_bw.log |
+| 292 | Доля топ-8 признаков в сумме SHAP, CatBoost A | 77,8 % | 77.8 % | reports/logs/figures_bw.log |
+| 293 | Доля топ-8 признаков в сумме SHAP, LogisticRegression A | 69,0 % | 69.0 % | reports/logs/figures_bw.log |
+| 294 | Время обучения финальных моделей на train, с (максимум) | 46,9 | 46.9 | Readme.md |
+| 295 | Время обучения финальных моделей на train, с (минимум) | 0,0 | 0.0 | Readme.md |
+| 296 | Время инференса на тесте, с (минимум) | 0,0116 | 0.0116 | Readme.md |
+| 297 | Время инференса на тесте, с (максимум) | 0,0406 | 0.0406 | Readme.md |

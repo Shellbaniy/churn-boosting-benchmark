@@ -61,19 +61,21 @@ BANNED_IN_RESULTS: tuple[str, ...] = (
     "позволяет заключить",
     "демонстрирует превосходство",
     "означает, что",
+    "иными словами",
+    "это означает",
 )
 BLIND_FORBIDDEN: tuple[str, ...] = (
     "Порубов",
-    "Несмиянова",
+    "Несмиянов",
     "Porubov",
     "Nesmiyanova",
+    "Уральск",
+    "Ural",
+    "@",
     "ORCID",
+    "github",
     "0009-",
-    "aleks.prb",
-    "eroninalena",
     "УрФУ",
-    "Уральский",
-    "Ural Federal",
     "Екатеринбург",
     "Ekaterinburg",
     "mail.ru",
@@ -81,6 +83,9 @@ BLIND_FORBIDDEN: tuple[str, ...] = (
     "ССЫЛКА НА РЕПОЗИТОРИЙ",
     "REPOSITORY LINK",
 )
+PLACEHOLDER_PREFIXES: tuple[str, ...] = ("[ПРОВЕРИТЬ", "[CHECK", "[НУЖЕН", "[RUSSIAN", "[REPOSITORY")
+FULL_FORBIDDEN_PLACEHOLDERS: tuple[str, ...] = ("[ССЫЛКА НА РЕПОЗИТОРИЙ",)
+FORBIDDEN_PHRASES: tuple[str, ...] = ("контрастное кодирование", "зарегистрирован", "не влияет")
 BLIND_REQUIRED: tuple[str, ...] = ("скрыта для рецензирования", "hidden for double-blind review")
 FULL_REQUIRED: tuple[str, ...] = (
     "Порубов Александр Витальевич",
@@ -264,13 +269,13 @@ def check_format(document: Document) -> list[Check]:
                 continue
             if run.font.name != "Times New Roman":
                 bad_font.append(run.text[:40])
-            if run.font.size is None or run.font.size.pt not in (12, 14):
+            if run.font.size is None or run.font.size.pt != 12:
                 bad_size.append(f"{run.text[:40]} ({run.font.size.pt if run.font.size else None})")
     checks.append(
         Check("Все фрагменты текста набраны Times New Roman", not bad_font, f"нарушений: {len(bad_font)} {bad_font[:3]}")
     )
     checks.append(
-        Check("Кегль 12 пт (заголовок 14 пт)", not bad_size, f"нарушений: {len(bad_size)} {bad_size[:3]}")
+        Check("Кегль 12 пт для всего текста, включая заголовок", not bad_size, f"нарушений: {len(bad_size)} {bad_size[:3]}")
     )
 
     ordered = ordered_paragraphs(document)
@@ -524,6 +529,63 @@ def check_formulas(full: Document, blind: Document) -> list[Check]:
     return checks
 
 
+def check_placeholders(full: Document, blind: Document) -> list[Check]:
+    """В docx не осталось служебных пометок-заглушек (кроме blind-заглушки репозитория)."""
+    checks: list[Check] = []
+    for name, document in (("полная", full), ("blind", blind)):
+        text = document_text(document)
+        found = [prefix for prefix in PLACEHOLDER_PREFIXES if prefix in text]
+        if name == "полная":
+            found += [prefix for prefix in FULL_FORBIDDEN_PLACEHOLDERS if prefix in text]
+        label = "В полной версии" if name == "полная" else "В blind-версии"
+        checks.append(
+            Check(
+                f"{label} нет служебных пометок [ПРОВЕРИТЬ]/[CHECK]/[НУЖЕН]/[RUSSIAN]/[REPOSITORY]",
+                not found,
+                f"найдены пометки: {found}" if found else "помеченных мест нет",
+            )
+        )
+    return checks
+
+
+def check_forbidden_phrases(full: Document, blind: Document) -> Check:
+    """В тексте обеих версий нет выражений «контрастное кодирование», «зарегистрирован», «не влияет»."""
+    found: list[str] = []
+    for name, document in (("полная", full), ("blind", blind)):
+        text = document_text(document).lower()
+        for phrase in FORBIDDEN_PHRASES:
+            if phrase in text:
+                found.append(f"{name}: «{phrase}»")
+    return Check(
+        "В тексте нет выражений «контрастное кодирование», «зарегистрирован», «не влияет»",
+        not found,
+        f"найдено: {found}" if found else f"проверено {len(FORBIDDEN_PHRASES)} выражений в обеих версиях, совпадений нет",
+    )
+
+
+def check_title_size(full: Document) -> Check:
+    """Титульный заголовок (RU и EN) — 12 пт и полужирный."""
+    from src import article_meta as meta
+
+    problems: list[str] = []
+    for title in (meta.TITLE_RU, meta.TITLE_EN):
+        paragraph = next((p for p in full.paragraphs if p.text.strip() == title), None)
+        if paragraph is None:
+            problems.append("заголовок не найден")
+            continue
+        runs = [run for run in paragraph.runs if run.text.strip()]
+        sizes = sorted({run.font.size.pt if run.font.size else None for run in runs}, key=str)
+        if sizes != [12]:
+            problems.append(f"кегль {sizes}")
+        if not all(run.bold for run in runs):
+            problems.append("не полужирный")
+    return Check(
+        "Титульный заголовок RU и EN: 12 пт, полужирный",
+        not problems,
+        "; ".join(problems) if problems else "оба заголовка 12 пт, полужирные",
+    )
+
+
 def write_report(checks: list[Check], stats: dict[str, int]) -> Path:
     lines = [
         "# Отчёт автопроверок рукописей",
@@ -568,6 +630,9 @@ def main() -> int:
     checks.extend(check_abstracts())
     checks.append(check_facts(full))
     checks.extend(check_anonymity(full, blind))
+    checks.extend(check_placeholders(full, blind))
+    checks.append(check_forbidden_phrases(full, blind))
+    checks.append(check_title_size(full))
     checks.extend(check_formulas(full, blind))
     report = write_report(checks, stats)
     failures = [check for check in checks if not check.ok]

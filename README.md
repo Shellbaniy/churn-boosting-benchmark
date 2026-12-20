@@ -187,7 +187,7 @@ Bootstrap-CI ROC-AUC на тесте у всех tuned-моделей лежит
 - `article/submission_form.md` — тексты для полей формы подачи и сопроводительное письмо;
 - `article/checks_report.md` — отчёт автопроверок.
 
-Сборка и проверка: `make article` (`make.bat article` в Windows) — последовательно запускает `python -m src.article_facts`, `python -m src.article_build`, `python -m src.article_checks`. Нумерация литературы в docx присваивается по порядку первого цитирования (`src/article_build.py`), библиография в двух стилях — `src/article_refs.py`. Помеченные `[ПРОВЕРИТЬ]` и `[НУЖЕН РУССКОЯЗЫЧНЫЙ ИСТОЧНИК]` места требуют проверки авторами.
+Сборка и проверка: `make article` (`make.bat article` в Windows) — последовательно запускает `python -m src.article_facts`, `python -m src.article_build`, `python -m src.article_checks`. Нумерация литературы в docx присваивается по порядку первого цитирования (`src/article_build.py`), библиография в двух стилях — `src/article_refs.py`. Пункты, требующие ввода авторов (URL репозитория, дата обращения, русскоязычные источники, транслитерация, год набора Telco, страницы двух источников), собраны в `article/open_items.md`.
 
 ## Лицензия
 

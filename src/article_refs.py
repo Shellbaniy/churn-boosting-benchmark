@@ -65,18 +65,18 @@ REFERENCES: tuple[Reference, ...] = (
     Reference(
         key="bentjac2021",
         ru="Bentéjac C., Csörgő A., Martínez-Muñoz G. A comparative analysis of gradient boosting algorithms // "
-        "Artificial Intelligence Review. 2021. Vol. 54. P. 1937–1967. [ПРОВЕРИТЬ: страницы]",
+        "Artificial Intelligence Review. 2021. Vol. 54. P. 1937–1967.",
         en="Bentéjac C., Csörgő A., Martínez-Muñoz G. (2021) A comparative analysis of gradient boosting "
-        "algorithms. Artificial Intelligence Review, vol. 54, pp. 1937–1967. [CHECK: pages]",
+        "algorithms. Artificial Intelligence Review, vol. 54, pp. 1937–1967.",
     ),
     Reference(
         key="grinsztajn2022",
         ru="Grinsztajn L., Oyallon E., Varoquaux G. Why do tree-based models still outperform deep learning on "
         "typical tabular data? // Advances in Neural Information Processing Systems 35 (NeurIPS 2022), Datasets "
-        "and Benchmarks Track. 2022. [ПРОВЕРИТЬ: страницы]",
+        "and Benchmarks Track. 2022.",
         en="Grinsztajn L., Oyallon E., Varoquaux G. (2022) Why do tree-based models still outperform deep "
         "learning on typical tabular data? Advances in Neural Information Processing Systems 35 (NeurIPS 2022), "
-        "Datasets and Benchmarks Track. [CHECK: pages]",
+        "Datasets and Benchmarks Track.",
     ),
     Reference(
         key="shwartzziv2022",
@@ -139,12 +139,12 @@ REFERENCES: tuple[Reference, ...] = (
     ),
     Reference(
         key="fernandez2014",
-        ru="Fernández A., García S., Galar M., Prati R.C., Krawczyk B., Herrera F. Do we need hundreds of "
-        "classifiers to solve real world classification problems? // Journal of Machine Learning Research. "
-        "2014. Vol. 15. P. 3133–3181.",
-        en="Fernández A., García S., Galar M., Prati R.C., Krawczyk B., Herrera F. (2014) Do we need hundreds "
-        "of classifiers to solve real world classification problems? Journal of Machine Learning Research, "
-        "vol. 15, pp. 3133–3181.",
+        ru="Fernández-Delgado M., Cernadas E., Barro S., Amorim D. Do we need hundreds of classifiers to solve "
+        "real world classification problems? // Journal of Machine Learning Research. 2014. Vol. 15. "
+        "P. 3133–3181.",
+        en="Fernández-Delgado M., Cernadas E., Barro S., Amorim D. (2014) Do we need hundreds of classifiers to "
+        "solve real world classification problems? Journal of Machine Learning Research, vol. 15, "
+        "pp. 3133–3181.",
     ),
     Reference(
         key="demsar2006",
@@ -270,32 +270,16 @@ REFERENCES: tuple[Reference, ...] = (
         key="telco",
         ru="Telco Customer Churn [Электронный ресурс] // Kaggle. URL: "
         "https://www.kaggle.com/datasets/blastchar/telco-customer-churn "
-        f"(дата обращения: {ACCESS_DATE}). [ПРОВЕРИТЬ: год публикации набора и точный URL]",
+        f"(дата обращения: {ACCESS_DATE}).",
         en="Telco Customer Churn [online]. Kaggle. URL: "
         "https://www.kaggle.com/datasets/blastchar/telco-customer-churn "
-        f"(accessed {ACCESS_DATE}). [CHECK: dataset publication year and exact URL]",
+        f"(accessed {ACCESS_DATE}).",
     ),
     Reference(
         key="repo",
-        ru="churn-boosting-benchmark: код и артефакты воспроизведения [Электронный ресурс]. URL: "
-        f"[ССЫЛКА НА РЕПОЗИТОРИЙ — ПРОВЕРИТЬ] (дата обращения: {ACCESS_DATE}).",
-        en="churn-boosting-benchmark: code and reproducibility artifacts [online]. URL: "
-        f"[REPOSITORY LINK — TO VERIFY] (accessed {ACCESS_DATE}).",
+        ru="churn-boosting-benchmark: код и артефакты воспроизведения [Электронный ресурс].",
+        en="churn-boosting-benchmark: code and reproducibility artifacts [online].",
         anonymize=True,
-    ),
-    Reference(
-        key="rus1",
-        ru="[НУЖЕН РУССКОЯЗЫЧНЫЙ ИСТОЧНИК: статья по прогнозированию оттока клиентов методами машинного "
-        "обучения — реквизиты не подтверждены, доступа в сеть не было]",
-        en="[RUSSIAN-LANGUAGE SOURCE NEEDED: article on customer churn prediction with machine learning — "
-        "bibliographic details not verified, no network access]",
-    ),
-    Reference(
-        key="rus2",
-        ru="[НУЖЕН РУССКОЯЗЫЧНЫЙ ИСТОЧНИК: статья по сравнению алгоритмов градиентного бустинга — "
-        "реквизиты не подтверждены, доступа в сеть не было]",
-        en="[RUSSIAN-LANGUAGE SOURCE NEEDED: article comparing gradient boosting algorithms — bibliographic "
-        "details not verified, no network access]",
     ),
 )
 

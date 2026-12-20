@@ -51,7 +51,7 @@ FIGURE_FORMATS: tuple[str, ...] = ("png", "tiff")
 CITE_RE = re.compile(r"\[@([^\]]+)\]")
 FONT_NAME = "Times New Roman"
 BODY_SIZE = Pt(12)
-TITLE_SIZE = Pt(14)
+TITLE_SIZE = Pt(12)
 FIGURE_WIDTH = Cm(16.0)
 
 
@@ -395,7 +395,10 @@ def add_front_matter(document: Document, blind: bool) -> None:
     add_paragraph(document, meta.TITLE_RU, bold=True, size=TITLE_SIZE, align=CENTER, indent_cm=0, space_after=6)
     if not blind:
         add_paragraph(document, meta.authors_line_ru(), align=CENTER, indent_cm=0)
-        add_paragraph(document, meta.AFFILIATION_RU, align=CENTER, indent_cm=0, space_after=6)
+        add_paragraph(document, meta.AFFILIATION_RU, align=CENTER, indent_cm=0)
+        for line in meta.email_lines_ru():
+            add_paragraph(document, line, align=CENTER, indent_cm=0)
+        add_paragraph(document, "", align=CENTER, indent_cm=0, space_after=6)
     add_paragraph(document, "Аннотация", bold=True, indent_cm=0, space_before=6, space_after=3, keep_with_next=True)
     for paragraph_text in abstract_paragraphs(SECTIONS_DIR / ABSTRACT_RU_FILE):
         add_paragraph(document, paragraph_text)
@@ -530,7 +533,9 @@ def add_english_block(document: Document, order: list[str], blind: bool) -> None
     if not blind:
         add_paragraph(document, meta.authors_line_en(), align=CENTER, indent_cm=0)
         add_paragraph(document, meta.AFFILIATION_EN, align=CENTER, indent_cm=0)
-        add_paragraph(document, meta.TRANSLITERATION_NOTE, align=CENTER, indent_cm=0, space_after=6)
+        for line in meta.email_lines_en():
+            add_paragraph(document, line, align=CENTER, indent_cm=0)
+        add_paragraph(document, "", align=CENTER, indent_cm=0, space_after=6)
     add_paragraph(document, "Abstract", bold=True, indent_cm=0, space_before=6, space_after=3, keep_with_next=True)
     for paragraph_text in abstract_paragraphs(SECTIONS_DIR / ABSTRACT_EN_FILE):
         add_paragraph(document, paragraph_text)

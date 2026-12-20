@@ -22,7 +22,7 @@ A comparative analysis of gradient boosting algorithms XGBoost, LightGBM, and Ca
 
 На 7043 наблюдениях (19 признаков, доля оттока 0,2654) выполнены стратифицированное разбиение 80/20, два варианта препроцессинга, тюнинг Optuna, подбор порогов по out-of-fold предсказаниям, повторная 5×5 кросс-валидация, corrected resampled t-test, bootstrap на тесте, точный тест МакНемара с поправкой Холма, SHAP и расчёт прибыли на клиента при сценарных допущениях.
 
-После поправки Холма различия ROC-AUC бустингов с логистической регрессией незначимы (p_holm не ниже 0,1134), как и между алгоритмами; значимы разница PR-AUC (0,6675 против 0,6271, p_holm 0,0016) и прибыли на клиента у XGBoost и LightGBM (11,92 против 10,72 у.е., p_holm 0,0252). Кодирование категориальных признаков на результат не влияет.
+После поправки Холма различия ROC-AUC бустингов с логистической регрессией незначимы (p_holm не ниже 0,1134), как и между алгоритмами; значимы разница PR-AUC (0,6675 против 0,6271, p_holm 0,0016) и прибыли на клиента у XGBoost и LightGBM (11,92 против 10,72 у.е., p_holm 0,0252). Влияние способа кодирования категориальных признаков не обнаружено.
 
 Выбор реализации бустинга статистически не обоснован, а эффект определяется порогом и бизнес-сценарием; модели следует сравнивать по PR-AUC и прибыли с доверительными интервалами и поправкой на множественные сравнения.
 
@@ -40,7 +40,7 @@ This study compares three gradient boosting implementations with logistic regres
 
 The experiments use 7043 observations (19 features, churn rate 0.2654), a stratified 80/20 split, two preprocessing variants, Optuna tuning, thresholds selected on out-of-fold predictions, repeated 5×5 cross-validation, the corrected resampled t-test, bootstrap on the test set, the exact McNemar test with Holm correction, SHAP, and profit per customer under scenario assumptions.
 
-After Holm correction, ROC-AUC differences between boosting models and logistic regression are not significant (p_holm at least 0.1134), nor are differences among boosting algorithms; PR-AUC (0.6675 versus 0.6271, p_holm 0.0016) and profit per customer for XGBoost and LightGBM (11.92 versus 10.72, p_holm 0.0252) differ significantly. Categorical encoding has no effect on the result.
+After Holm correction, ROC-AUC differences between boosting models and logistic regression are not significant (p_holm at least 0.1134), nor are differences among boosting algorithms; PR-AUC (0.6675 versus 0.6271, p_holm 0.0016) and profit per customer for XGBoost and LightGBM (11.92 versus 10.72, p_holm 0.0252) differ significantly. No effect of categorical encoding was detected.
 
 The choice of a particular boosting implementation is not statistically justified, while the business effect is driven by the threshold and the business scenario; models should be compared by PR-AUC and profit with confidence intervals and correction for multiple comparisons.
 
@@ -55,7 +55,7 @@ customer churn prediction; gradient boosting; XGBoost; LightGBM; CatBoost; stati
 | 1 | Порубов Александр Витальевич | aleks.prb@mail.ru | 0009-0001-5199-8232 | студент, Институт радиоэлектроники и информационных технологий, ФГАОУ ВО «Уральский федеральный университет имени первого Президента России Б. Н. Ельцина», 620002, г. Екатеринбург, ул. Мира, 19, Россия | корреспондирующий автор |
 | 2 | Несмиянова Елена Сергеевна | eroninalena@yandex.ru | 0009-0004-3076-3962 | аспирант, Учебно-научный центр «Информационная безопасность», ФГАОУ ВО «Уральский федеральный университет имени первого Президента России Б. Н. Ельцина», 620002, г. Екатеринбург, ул. Мира, 19, Россия | соавтор |
 
-Английские формы ФИО: Aleksandr V. Porubov, Elena S. Nesmiyanova `[ПРОВЕРИТЬ: транслитерация по ГОСТ 7.79 (система Б) / Scopus-стилю]`.
+Английские формы ФИО: Aleksandr V. Porubov, Elena S. Nesmiyanova (подтверждение транслитерации — см. `article/open_items.md`).
 
 ## Комментарий редактору (сопроводительное письмо)
 
@@ -69,15 +69,15 @@ customer churn prediction; gradient boosting; XGBoost; LightGBM; CatBoost; stati
 
 ## Данные и код
 
-Набор данных: Telco Customer Churn (Kaggle) — https://www.kaggle.com/datasets/blastchar/telco-customer-churn (дата обращения: 19.12.2026) `[ПРОВЕРИТЬ: год публикации набора и точный URL]`.
-Код и артефакты: churn-boosting-benchmark — `[ССЫЛКА НА РЕПОЗИТОРИЙ — ПРОВЕРИТЬ: публичный ли репозиторий и как его указывать]`; в blind-версии вместо ссылки стоит заглушка «[ссылка на репозиторий скрыта для рецензирования]».
+Набор данных: Telco Customer Churn (Kaggle) — https://www.kaggle.com/datasets/blastchar/telco-customer-churn (дата обращения: 19.12.2026).
+Код и артефакты: churn-boosting-benchmark — URL репозитория см. в `article/open_items.md`; в blind-версии вместо ссылки стоит заглушка «[ссылка на репозиторий скрыта для рецензирования]».
 
 ## Технические параметры рукописи
 
-- Объём основного текста: 29 718 знаков с пробелами («Введение» — «Заключение», без таблиц и подписей); с подписями рисунков и таблиц — 30 796 знаков; весь документ — 52 342 знака.
-- Таблиц: 4. Рисунков: 5. Источников: 35. Формул OMML: 2.
+- Объём основного текста: 29 484 знака с пробелами («Введение» — «Заключение», без таблиц и подписей); с подписями рисунков и таблиц — 30 562 знака; весь документ — 51 267 знаков.
+- Таблиц: 4. Рисунков: 5. Источников: 33. Формул OMML: 2.
 - Файлы: `article/manuscript_full.docx` (полная версия), `article/manuscript_blind.docx` (для двойного слепого рецензирования), рисунки — `article/figures/`.
 
 ## Открытые вопросы к автору
 
-См. список открытых вопросов в итоговом отчёте задачи: `[ПРОВЕРИТЬ]`-метки в рукописи и файлах статьи (ссылка на репозиторий, год и URL набора данных, транслитерация ФИО, страницы двух источников), заглушки `[НУЖЕН РУССКОЯЗЫЧНЫЙ ИСТОЧНИК]`, подтверждение конфликта интересов, финансирования и благодарностей.
+Все пункты, по которым не было ввода (URL репозитория, дата подачи, русскоязычные источники, транслитерация, год и URL набора Telco, страницы двух источников), собраны в `article/open_items.md`. В тексте обеих версий служебных пометок `[ПРОВЕРИТЬ…]`/`[CHECK…]`/`[НУЖЕН…]`/`[RUSSIAN…]`/`[REPOSITORY…]` нет; подтверждение конфликта интересов, финансирования и благодарностей остаётся за авторами.
